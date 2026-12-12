@@ -1,60 +1,43 @@
-# Brute Force Lab
+# Auditoria de Segurança de Autenticação
 
 ## Sobre o projeto
+Projeto educacional desenvolvido durante o curso Santander Cibersegurança: Do Zero à Prática, em parceria com a DIO.
 
-Projeto desenvolvido como parte do curso Cibersegurança: Do Zero à Prática, oferecido pelo Santander em parceria com a DIO.
-
-O objetivo é estudar vulnerabilidades relacionadas à autenticação, compreender ataques de brute force e analisar medidas de proteção.
+O objetivo é estudar riscos relacionados à autenticação, compreender ataques de força bruta em nível conceitual e avaliar mecanismos de proteção.
 
 ## Objetivos
-
-- Compreender o funcionamento de ataques de força bruta.
-- Conhecer a ferramenta Medusa.
-- Estudar vulnerabilidades em serviços FTP, SMB e aplicações Web.
-- Identificar riscos relacionados a senhas fracas.
-- Documentar medidas de prevenção e boas práticas de segurança.
+- Compreender riscos de senhas fracas.
+- Estudar ataques de força bruta e Password Spraying.
+- Conhecer ferramentas de auditoria, incluindo Medusa.
+- Avaliar mecanismos de proteção.
+- Documentar resultados e recomendações defensivas.
 
 ## Ambiente
-
-- SO: Kali Linux
+- Sistema operacional: Kali Linux
 - Virtualização: Oracle VirtualBox
-- Ambiente vulnerável: Metasploitable 2 / DVWA
-- Ferramenta: Medusa
-- Rede: ambiente isolado
+- Laboratório previsto: Metasploitable 2 e DVWA
+- Ferramenta estudada: Medusa
+- Escopo: ambiente virtual isolado e autorizado.
 
-## Cenários de estudo
+## Cenários
+- FTP: análise dos riscos de autenticação.
+- DVWA: estudo de formulários e mecanismos de proteção.
+- SMB: análise de segurança de autenticação em compartilhamentos.
 
-### 1. FTP
-Estudo dos riscos relacionados à autenticação FTP e senhas fracas.
+## Estrutura
+- README.md: apresentação do projeto.
+- metodologia.md: metodologia de avaliação.
+- resultados.md: registro dos resultados.
+- mitigacoes.md: recomendações defensivas.
+- evidencias/: documentação das evidências.
 
-### 2. DVWA
-Análise de formulários de autenticação e mecanismos de proteção.
+## Situação
+Os cenários ainda precisam ter seus resultados práticos registrados. Nenhum resultado de teste é presumido.
 
-### 3. SMB
-Estudo dos riscos de autenticação em compartilhamentos de rede.
-
-## Resultados e evidências
-
-Os resultados serão documentados durante o desenvolvimento do projeto.
-
-As evidências serão armazenadas na pasta `images/`.
-
-## Medidas de mitigação
-
-- Utilizar senhas fortes.
-- Implementar autenticação multifator (MFA).
-- Aplicar políticas de limitação de tentativas.
-- Monitorar logs.
-- Desabilitar serviços desnecessários.
-- Restringir acessos por meio do firewall.
-- Manter sistemas atualizados.
-
-## Considerações finais
-
-O projeto busca demonstrar a importância de identificar falhas de autenticação e implementar medidas preventivas para proteger sistemas e redes.
+## Mitigações
+Consultar [mitigacoes.md](mitigacoes.md).
 
 ## Autor
+Vinicius - Estudante de Cibersegurança e Infraestrutura de TI.
 
-Projeto desenvolvido para fins educacionais — DIO / Santander.
-
-**Área de estudo:** Cibersegurança e Infraestrutura de TI.
+Projeto desenvolvido para fins educacionais.

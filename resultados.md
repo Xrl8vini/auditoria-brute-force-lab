@@ -1,28 +1,28 @@
 # Resultados e Observações
 
-## Informações do laboratório
+## Ambiente
+- Sistema: Kali Linux
+- Virtualização: Oracle VirtualBox
+- Laboratório previsto: Metasploitable 2 / DVWA
+- Objetivo: avaliação de segurança de autenticação.
 
-- SO: Kali Linux
-- Ambiente: Laboratório virtual
-- Objetivo: Estudo de segurança de autenticação
+## Registro dos cenários
 
-## Registro dos estudos
+| Cenário | Situação |
+|---|---|
+| FTP | Pendente de avaliação |
+| DVWA | Pendente de avaliação |
+| SMB | Pendente de avaliação |
 
-### FTP
-- Status: Pendente
-- Observações:
-- Evidências:
+## Critérios observados
+- Política de senhas.
+- Proteção contra tentativas repetidas.
+- Registro de autenticação.
+- Controle de acesso.
+- Mecanismos de bloqueio.
 
-### DVWA
-- Status: Pendente
-- Observações:
-- Evidências:
+## Evidências
+Nenhuma evidência prática foi registrada nesta versão.
 
-### SMB
-- Status: Pendente
-- Observações:
-- Evidências:
-
-## Considerações finais
-
-Os resultados serão preenchidos conforme os estudos forem realizados.
+## Conclusão parcial
+A documentação inicial foi organizada. A avaliação prática ainda precisa ser realizada e registrada para permitir conclusões técnicas fundamentadas.
